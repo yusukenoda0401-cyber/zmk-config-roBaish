@@ -29,11 +29,6 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
-            bindings = <&kp TAB>;
-            key-positions = <11 12>;
-        };
-
         shift_tab {
             bindings = <&kp LANGUAGE_2>;
             key-positions = <12 13>;
@@ -44,19 +39,19 @@
             key-positions = <18 19>;
         };
 
-        double_quotation {
-            bindings = <&kp LG(SPACE)>;
-            key-positions = <20 19>;
+        emoji {
+            bindings = <&kp LG(PERIOD)>;
+            key-positions = <2 3>;
         };
 
-        copy {
+        Copy {
             bindings = <&kp LC(C)>;
-            key-positions = <24 25>;
+            key-positions = <3 4>;
         };
 
-        paste {
-            bindings = <&kp RC(V)>;
-            key-positions = <30 31>;
+        Paste {
+            bindings = <&kp LC(V)>;
+            key-positions = <13 14>;
         };
     };
 
