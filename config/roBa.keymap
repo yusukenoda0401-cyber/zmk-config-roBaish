@@ -9,9 +9,7 @@
     tapping-term-ms = <120>;
 };
 
-&lt {
-    tapping-term-ms = <120>;
-};
+&lt { tapping-term-ms = <120>; };
 
 &trackball {
     automouse-layer = <4>;
@@ -34,11 +32,6 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
-            bindings = <&kp TAB>;
-            key-positions = <11 12>;
-        };
-
         shift_tab {
             bindings = <&kp LANGUAGE_2>;
             key-positions = <12 13>;
@@ -49,19 +42,19 @@
             key-positions = <18 19>;
         };
 
-        double_quotation {
-            bindings = <&kp LG(SPACE)>;
-            key-positions = <20 19>;
-        };
-
         copy {
             bindings = <&kp LC(C)>;
-            key-positions = <24 25>;
+            key-positions = <4 3>;
         };
 
         paste {
             bindings = <&kp RC(V)>;
-            key-positions = <30 31>;
+            key-positions = <14 13>;
+        };
+
+        emoji {
+            bindings = <&kp LG(PERIOD)>;
+            key-positions = <3 2>;
         };
     };
 
