@@ -56,6 +56,16 @@
             bindings = <&kp LG(PERIOD)>;
             key-positions = <3 2>;
         };
+
+        leftC {
+            bindings = <&mkp MB1>;
+            key-positions = <9 8>;
+        };
+
+        rightC {
+            bindings = <&mkp MB2>;
+            key-positions = <21 20>;
+        };
     };
 
     macros {
